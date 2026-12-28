@@ -324,10 +324,11 @@ export default function UploadForm() {
                                 <div style={{ marginTop: '12px', padding: '10px', background: '#f5f0ff', borderRadius: '6px', fontSize: '0.85rem', color: '#555', textAlign: 'left', maxWidth: '440px' }}>
                                     <strong>💡 How to apply on your Corsair Galleon 100 SD:</strong>
                                     <ol style={{ marginTop: '6px', paddingLeft: '18px' }}>
-                                        <li>Open <strong>Corsair iCUE</strong> on your computer.</li>
+                                        <li><strong>Extract the ZIP</strong> first (Windows: right-click &rarr; Extract All; Mac: double-click). The app can&apos;t use the ZIP itself.</li>
+                                        <li>Open the <strong>Elgato Stream Deck</strong> app and select your Galleon.</li>
                                         <li>Use <code>screen.gif</code> as the background image of the top display.</li>
-                                        <li>Assign each <code>tile_r#_c#.gif</code> to its matching button (rows 1&ndash;4, columns 1&ndash;3).</li>
-                                        <li>When placed correctly, the animation flows across the full device. 🎉</li>
+                                        <li>Set each <code>tile_r#_c#.gif</code> as the icon of its matching key, not as the background (rows 1&ndash;4, columns 1&ndash;3).</li>
+                                        <li>Each GIF plays separately, so the screen and keys may not stay perfectly in sync.</li>
                                     </ol>
                                 </div>
                             ) : (

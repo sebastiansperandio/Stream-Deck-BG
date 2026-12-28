@@ -96,7 +96,7 @@ export default async function DevicePage({
             <div className="device-spec-row">
               <span className="device-spec-label">.streamDeckProfile export</span>
               <span className="device-spec-value">
-                {device.exportsProfile ? "Yes" : "No (uses iCUE)"}
+                {device.exportsProfile ? "Yes" : "Not yet (ZIP only)"}
               </span>
             </div>
           </div>
@@ -125,7 +125,7 @@ export default async function DevicePage({
               <strong>Download the result.</strong>{" "}
               {device.exportsProfile
                 ? "Get the .streamDeckProfile file and import it via the Stream Deck app → Profiles → Import. All tiles assign automatically."
-                : "Get a ZIP with one screen.gif (for the top display) and the individual tile GIFs (for the buttons). Drop them into iCUE on the matching surfaces."}
+                : "Get a ZIP with one screen.gif (for the top display) and the individual tile GIFs (for the buttons). Extract the ZIP, then assign each GIF in the Stream Deck app."}
             </li>
           </ol>
 
