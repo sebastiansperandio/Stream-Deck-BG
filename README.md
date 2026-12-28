@@ -35,7 +35,7 @@ This project is designed to **recut** larger GIFs into multiple smaller **animat
 | **Stream Deck Plus** | 384×192        | 96×96     | 4×2         |       |
 | **Stream Deck Neo**  | 384×192        | 96×96     | 4×2         |       |
 | **Stream Deck XL**   | 768×384        | 96×96     | 8×4         |       |
-| **Corsair Galleon 100 SD** | 288×576    | 96×96     | 3×4 + screen | Outputs `screen.gif` (top 288×192 display) + 12 button tiles. Use with Corsair iCUE; `.streamDeckProfile` export is skipped. Support added thanks to **Kevin McComas**. |
+| **Corsair Galleon 100 SD** | 288×576    | 96×96     | 3×4 + screen | Outputs `screen.gif` (top 288×192 display) + 12 button tiles. Extract the ZIP and assign the GIFs in the Elgato Stream Deck app; `.streamDeckProfile` export is not available yet. The screen and keys may not stay perfectly in sync. Support added thanks to **Kevin McComas**. |
 
 ---
 

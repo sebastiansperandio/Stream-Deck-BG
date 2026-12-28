@@ -256,11 +256,11 @@ export const devices: DeviceData[] = [
     exportsProfile: false,
     metaTitle: "Corsair Galleon 100 SD GIF Background — Free Screen + Button Tile Generator",
     metaDescription:
-      "Make an animated background for the Corsair Galleon 100 SD (Stream Deck integrated keyboard). Slices a 288×576 GIF into one screen.gif + 12 button tiles, ready for iCUE.",
+      "Make an animated background for the Corsair Galleon 100 SD (Stream Deck integrated keyboard). Slices a 288×576 GIF into one screen.gif + 12 button tiles for the Stream Deck app.",
     intro:
       "The Corsair Galleon 100 SD is the unique device in the lineup: it pairs Elgato's screen technology with a Corsair keyboard, so the top half is a continuous display and the bottom half is a 4×3 button grid. Most slicers can't handle this composite layout — this one does, in a single upload.",
     uniqueAngle:
-      "Unlike pure Stream Decks, the Galleon 100 SD is configured through Corsair iCUE, not the Stream Deck app. So the slicer skips the .streamDeckProfile export and instead returns a ZIP with one uncut screen.gif (for the 288×192 top display) and 12 individual button-tile GIFs (96×96 each). Drop them into iCUE on the matching surfaces and the animation flows seamlessly across the entire device.",
+      "The Galleon 100 SD's keys and screen are customized in the Elgato Stream Deck app, just like a regular Stream Deck. The slicer doesn't export a .streamDeckProfile for this model yet, so it returns a ZIP with one uncut screen.gif (for the top display) and 12 individual button-tile GIFs (96×96 each). Extract the ZIP first, then assign each GIF in the Stream Deck app. The screen and keys are separate GIFs, so they may not stay perfectly in sync.",
     faq: [
       {
         q: "What size GIF does the Corsair Galleon 100 SD need?",
@@ -268,15 +268,19 @@ export const devices: DeviceData[] = [
       },
       {
         q: "Why doesn't the slicer give me a .streamDeckProfile for this device?",
-        a: "The Galleon 100 SD uses Corsair iCUE, not the Elgato Stream Deck app. iCUE doesn't support the .streamDeckProfile format, so the slicer instead delivers the ready-to-assign GIF files directly. Just drop them into iCUE manually.",
+        a: "Profile export isn't available for the Galleon 100 SD in this tool yet. For now you get a ZIP with the GIF files, which you assign by hand in the Elgato Stream Deck app.",
+      },
+      {
+        q: "Why can't I use the ZIP file directly on my Galleon 100 SD?",
+        a: "The ZIP is only a container, so the Stream Deck app can't use it as an image. Extract it first (Windows: right-click → Extract All; Mac: double-click), then use the GIF files inside.",
       },
       {
         q: "What's the difference between screen.gif and the tile_r#_c#.gif files?",
         a: "screen.gif is one continuous 288×192 px animation for the top display of the Galleon 100 SD (it's NOT sliced into buttons). The 12 tile_r#_c#.gif files are 96×96 px each and go on the buttons of the 4×3 grid below the screen.",
       },
       {
-        q: "Will the animation flow seamlessly across screen and buttons?",
-        a: "Yes, as long as your source GIF is one continuous 288×576 px image where the top and bottom halves visually connect. The slicer doesn't add any borders or gaps — what you see in the source is what plays on the device.",
+        q: "Will the animation stay in sync across the screen and buttons?",
+        a: "Not always. The screen and each button play their own separate GIF, so they can drift apart. The physical gaps between keys also interrupt the image. Subtle, slow animations hide this best.",
       },
     ],
   },

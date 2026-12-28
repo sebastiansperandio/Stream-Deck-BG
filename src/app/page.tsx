@@ -86,12 +86,13 @@ export default function Home() {
 
           <h3>Can I use this with the Corsair Galleon 100 SD?</h3>
           <p>
-            Yes. The Corsair Galleon 100 SD uses Elgato&apos;s screen technology, but it&apos;s
-            controlled by Corsair iCUE (not the Stream Deck app). For this device, the Slicer
+            Yes. The keys and screen of the Corsair Galleon 100 SD are customized in the Elgato
+            Stream Deck app. For this device, the Slicer
             outputs a ZIP containing one <code>screen.gif</code> for the top 288&times;192 display
-            and 12 individual <code>tile_r#_c#.gif</code> files for the button grid below, ready to
-            assign in iCUE. The <code>.streamDeckProfile</code> export is skipped for this device
-            because iCUE doesn&apos;t use that format.
+            and 12 individual <code>tile_r#_c#.gif</code> files for the button grid below.
+            Extract the ZIP first, then assign each GIF in the app. The{" "}
+            <code>.streamDeckProfile</code> export isn&apos;t available for this device yet, and
+            because every GIF plays separately, the screen and keys may not stay perfectly in sync.
           </p>
 
           <h3>Why does my GIF need a specific size?</h3>
